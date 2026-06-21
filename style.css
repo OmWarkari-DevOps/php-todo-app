@@ -1,0 +1,13 @@
+body { font-family: Arial, Helvetica, sans-serif; background:#f7f7f7; color:#222; }
+.container { max-width:800px; margin:30px auto; background:#fff; padding:20px; box-shadow:0 2px 6px rgba(0,0,0,0.08); }
+h1 { margin-top:0 }
+form input[type="text"], form textarea { width:100%; padding:8px; margin:6px 0 12px; border:1px solid #ddd; border-radius:4px }
+button, .btn { background:#28a745; color:#fff; border:none; padding:8px 12px; border-radius:4px; text-decoration:none }
+.btn.secondary { background:#6c757d }
+.todo { display:flex; justify-content:space-between; align-items:center; padding:10px; border-bottom:1px solid #eee }
+.todo .meta { color:#666; font-size:13px }
+.done { text-decoration:line-through; color:#999 }
+.actions a { margin-left:8px; color:#fff; padding:6px 8px; border-radius:4px; text-decoration:none }
+.actions a.edit { background:#007bff }
+.actions a.delete { background:#dc3545 }
+.actions a.toggle { background:#17a2b8 }
