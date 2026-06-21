@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: php-todo-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: php-todo
+  template:
+    metadata:
+      labels:
+        app: php-todo
+    spec:
+      containers:
+      - name: php-todo
+        image: php:8.2-apache
+        ports:
+        - containerPort: 80
+        volumeMounts:
+        - name: app-code
+          mountPath: /var/www/html
+      volumes:
+      - name: app-code
+        hostPath:
+          path: ./
+          type: Directory

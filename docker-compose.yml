@@ -30,10 +30,9 @@ services:
       db:
         condition: service_healthy
     environment:
-      - DB_HOST=db
+      - $host=mysql
       - DB_NAME=php_todo
       - DB_USER=todouser
       - DB_PASS=todopass
-
 volumes:
   db_data:
